@@ -1,0 +1,63 @@
+---------------------------|---------|----------|---------|---------|-------------------
+File                       | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+---------------------------|---------|----------|---------|---------|-------------------
+All files                  |   99.51 |       98 |    99.4 |     100 |                   
+ src                       |   97.43 |      100 |   92.85 |     100 |                   
+  App.jsx                  |     100 |      100 |     100 |     100 |                   
+  estilos.js               |     100 |      100 |     100 |     100 |                   
+  utils.js                 |   97.05 |      100 |    92.3 |     100 |                   
+ src/components            |     100 |      100 |     100 |     100 |                   
+  AvisoRespaldo.jsx        |     100 |      100 |     100 |     100 |                   
+  BarraProgreso.jsx        |     100 |      100 |     100 |     100 |                   
+  Cargando.jsx             |     100 |      100 |     100 |     100 |                   
+  ControlCantidad.jsx      |     100 |      100 |     100 |     100 |                   
+  EstadoVacio.jsx          |     100 |      100 |     100 |     100 |                   
+  FiltroChips.jsx          |     100 |      100 |     100 |     100 |                   
+  IndicadorCarga.jsx       |     100 |      100 |     100 |     100 |                   
+  InsigniaNivel.jsx        |     100 |      100 |     100 |     100 |                   
+  Layout.jsx               |     100 |      100 |     100 |     100 |                   
+  MensajeError.jsx         |     100 |      100 |     100 |     100 |                   
+  MenuPrincipal.jsx        |     100 |      100 |     100 |     100 |                   
+  PanelPruebas.jsx         |     100 |      100 |     100 |     100 |                   
+  Peticion.jsx             |     100 |      100 |     100 |     100 |                   
+  TarjetaEjercicio.jsx     |     100 |      100 |     100 |     100 |                   
+  TarjetaEntrenamiento.jsx |     100 |      100 |     100 |     100 |                   
+ src/context               |     100 |      100 |     100 |     100 |                   
+  PlanContext.jsx          |     100 |      100 |     100 |     100 |                   
+ src/hooks                 |   97.22 |    92.85 |     100 |     100 |                   
+  useApi.js                |     100 |      100 |     100 |     100 |                   
+  useCargaGlobal.js        |     100 |      100 |     100 |     100 |                   
+  useConsulta.js           |   96.29 |    91.66 |     100 |     100 | 33                
+  useGraphQL.js            |     100 |      100 |     100 |     100 |                   
+  usePlan.js               |     100 |      100 |     100 |     100 |                   
+ src/mocks                 |     100 |      100 |     100 |     100 |                   
+  datos.js                 |     100 |      100 |     100 |     100 |                   
+  esquema.js               |     100 |      100 |     100 |     100 |                   
+  graphql.js               |     100 |      100 |     100 |     100 |                   
+  handlers.js              |     100 |      100 |     100 |     100 |                   
+  modo.js                  |     100 |      100 |     100 |     100 |                   
+ src/pages                 |     100 |      100 |     100 |     100 |                   
+  DetalleEntrenamiento.jsx |     100 |      100 |     100 |     100 |                   
+  Entrenamientos.jsx       |     100 |      100 |     100 |     100 |                   
+  Inicio.jsx               |     100 |      100 |     100 |     100 |                   
+  MiPlan.jsx               |     100 |      100 |     100 |     100 |                   
+  NoEncontrada.jsx         |     100 |      100 |     100 |     100 |                   
+  Progreso.jsx             |     100 |      100 |     100 |     100 |                   
+ src/servicios             |     100 |    93.18 |     100 |     100 |                   
+  api.js                   |     100 |    93.18 |     100 |     100 | 40,104,160        
+  consultas.js             |     100 |      100 |     100 |     100 |                   
+  estadoCarga.js           |     100 |      100 |     100 |     100 |                   
+---------------------------|---------|----------|---------|---------|-------------------
+
+=============================== Coverage summary ===============================
+Statements   : 99.51% ( 409/411 )
+Branches     : 98% ( 197/201 )
+Functions    : 99.4% ( 168/169 )
+Lines        : 100% ( 346/346 )
+================================================================================
+
+Test Suites: 11 passed, 11 total
+Tests:       194 passed, 194 total
+Snapshots:   0 total
+Time:        4.916 s, estimated 6 s
+Ran all test suites.
