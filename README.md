@@ -18,8 +18,8 @@ Está hecha con **HTML, CSS (Tailwind), JavaScript y React** (React Router, Cont
 
 | Nivel | Herramientas | Resultado |
 |---|---|---|
-| Pruebas unitarias y de integración | Jest + React Testing Library + MSW | **194 pruebas** · cobertura **99,5 % Statements · 99,4 % Functions · 100 % Lines** (se pedía 70 %) |
-| Pruebas end-to-end (E2E) | Cypress | **27 pruebas en 7 archivos** (se pedían 4) |
+| Pruebas unitarias y de integración | Jest + React Testing Library + MSW | **194 pruebas** · cobertura **99,5 % Statements · 99,4 % Functions · 100 % Lines**  |
+| Pruebas end-to-end (E2E) | Cypress | **27 pruebas en 7 archivos**  |
 | Análisis estático (linting) | ESLint | 0 errores |
 
 Detalle de la cobertura por archivo en [`docs/cobertura.txt`](docs/cobertura.txt).
